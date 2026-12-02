@@ -1,6 +1,6 @@
 # Changelog since v2.32
 
-[Full release details](https://github.com/icosa-foundation/open-brush/compare/v2.32...5fefab167107b3eb7a05357e023a576e7ea48bcc)
+[Full release details](https://github.com/icosa-foundation/open-brush/compare/v2.32...3dc499ad392bdb5df13f62d5da2af6b87911b4c1)
 
 ## 🚀 Features
 
@@ -127,6 +127,8 @@
 - Fix publish jobs and some general build cleanup ([PR #1156](https://github.com/icosa-foundation/open-brush/pull/1156) by @mikeage)
 
 - Separate 2d builds for Android Viewer ([PR #1220](https://github.com/icosa-foundation/open-brush/pull/1220) by @andybak)
+
+- Switch from macos-26 to xcode-27 (yes, that is the naming convention now) ([PR #1244](https://github.com/icosa-foundation/open-brush/pull/1244) by @mikeage)
 
 
 ## 📦 Dependencies / Maintenance
