@@ -48,6 +48,12 @@ You can download these builds to try out new features. Sometimes the sketches yo
 [old-or-completed-feature-builds](old-or-completed-feature-builds/)
 {% endcontent-ref %}
 
+### Expired downloads
+
+Experimental downloads are GitHub Actions artifacts, which expire after 90 days. Each feature page links to a specific build and to that branch's build history.
+
+If a download has expired, open the build history, choose the latest successful **Builds** run, and scroll to **Artifacts**. Sign in to GitHub to download an artifact from that page. If no unexpired artifacts remain, a maintainer needs to rebuild the branch.
+
 ## Multibrush (Tilt Brush fork)
 
 Multibrush is mostly an [experimental mode build](main-experimental-build.md) with two extra features:

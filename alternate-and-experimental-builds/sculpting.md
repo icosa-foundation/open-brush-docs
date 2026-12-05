@@ -8,11 +8,12 @@ Status: <mark style="color:red;">Experimental. Saved sketches are incompatible w
 
 ## Download
 
-* [Oculus Quest 1](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fsculpting/Oculus%20Quest%20%282%2B%29.zip)
-* [Oculus Quest 2 or 3](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fsculpting/Oculus%20Quest%20%282%2B%29.zip)
-* [Oculus PC VR](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fsculpting/Windows%20Rift.zip)(Rift, Quest via Link cable...)
-* [SteamVR and other PC VR](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fsculpting/Windows%20OpenXR.zip)(Vive, Index, Reverb...)
-* [Other Builds](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fsculpting) (Pico, Pimax etc)
+Build from **11 November 2026**. Downloads expire after 90 days. Check the [build history](https://github.com/icosa-foundation/open-brush/actions/workflows/build.yml?query=branch%3Afeature%2Fsculpting) for newer builds; see [download help](README.md#expired-downloads) if a link has expired.
+
+* [Meta Quest](https://nightly.link/icosa-foundation/open-brush/actions/runs/42995203994/Android%20Meta%20Quest.zip)
+* [Windows PC VR (OpenXR)](https://nightly.link/icosa-foundation/open-brush/actions/runs/42995203994/Windows%20OpenXR.zip) (Rift, Quest via Link, Vive, Index, Pimax and other OpenXR headsets)
+* [Pico and other Android OpenXR headsets](https://nightly.link/icosa-foundation/open-brush/actions/runs/42995203994/Android%20OpenXR.zip)
+* [Other Builds](https://nightly.link/icosa-foundation/open-brush/actions/runs/42995203994)
 * [Code](https://github.com/icosa-foundation/open-brush/tree/feature/sculpting)
 
 ### What does it do?

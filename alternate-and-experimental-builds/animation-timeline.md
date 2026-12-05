@@ -8,11 +8,12 @@ Developed by [Benji Costin](mailto:b3nsup@gmail.com) with support from [The Icos
 
 ## Download
 
-* [Oculus Quest 1](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fanimation/Oculus%20Quest%20\(2%2B\).zip)
-* [Oculus Quest 2 or 3](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fanimation/Oculus%20Quest%20\(2%2B\).zip)
-* [Oculus PC VR](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fanimation/Windows%20Rift.zip)(Rift, Quest via Link cable...)
-* [SteamVR and other PC VR](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fanimation/Windows%20OpenXR.zip)(Vive, Index, Reverb...)
-* [Other Builds](https://nightly.link/icosa-foundation/open-brush/workflows/build/feature%2Fanimation) (Pico, Pimax etc)
+Build from **3 December 2026**. Downloads expire after 90 days. Check the [build history](https://github.com/icosa-foundation/open-brush/actions/workflows/build.yml?query=branch%3Afeature%2Fanimation) for newer builds; see [download help](README.md#expired-downloads) if a link has expired.
+
+* [Meta Quest](https://nightly.link/icosa-foundation/open-brush/actions/runs/47118096462/Android%20Meta%20Quest.zip)
+* [Windows PC VR (OpenXR)](https://nightly.link/icosa-foundation/open-brush/actions/runs/47118096462/Windows%20OpenXR.zip) (Rift, Quest via Link, Vive, Index, Pimax and other OpenXR headsets)
+* [Pico and other Android OpenXR headsets](https://nightly.link/icosa-foundation/open-brush/actions/runs/47118096462/Android%20OpenXR.zip)
+* [Other Builds](https://nightly.link/icosa-foundation/open-brush/actions/runs/47118096462)
 * [Code](https://github.com/icosa-foundation/open-brush/tree/feature/animation)
 
 ### What does it do?
