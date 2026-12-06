@@ -1,6 +1,6 @@
 # Changelog since v2.32
 
-[Full release details](https://github.com/icosa-foundation/open-brush/compare/v2.32...3dc499ad392bdb5df13f62d5da2af6b87911b4c1)
+[Full release details](https://github.com/icosa-foundation/open-brush/compare/v2.32...5f91eda037266301ab6211b5e9f5fecaf8c93f01)
 
 ## 🚀 Features
 
@@ -143,6 +143,8 @@
 - Put UNITY_LIBRARY_CACHE_PATHS in the proper step ([PR #1160](https://github.com/icosa-foundation/open-brush/pull/1160) by @mikeage)
 
 - Integration branch for the PRs that will be merged soon ([PR #1212](https://github.com/icosa-foundation/open-brush/pull/1212) by @andybak)
+
+- Use pinch for painting and grabbing with hand tracking ([PR #1247](https://github.com/icosa-foundation/open-brush/pull/1247) by @andybak)
 
 
 
