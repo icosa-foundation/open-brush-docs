@@ -7,6 +7,7 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 ### Scripting & Extensibility
 
 * [Plugin Scripting](user-guide/using-plugins/) - Create custom tools and modify painting behavior with Lua scripts
+* [Symmetry for Tool Plugins](user-guide/using-plugins/writing-plugins/writing-a-tool-plugin.md#tool-plugins-and-symmetry) - Apply the active mirror pattern to strokes drawn by a plugin
 * [Scripting API](user-guide/open-brush-api/) - WebSocket and HTTP API support
 * [Camera Paths from Plugins](user-guide/using-plugins/writing-plugins/camera-paths.md) - Create, edit, sample and render camera paths with Lua
 * [Live Brush Previews for Tool Plugins](release-history/v2.33.md#live-brush-previews-for-tool-plugins) *(upcoming)* - Preview the stroke with its actual brush while holding the trigger, then release to draw it
@@ -14,14 +15,17 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 
 ### Import & Export
 
-* [VOX File Import](release-history/v2.13.md#vox-file-import) - Import Magicavoxel .vox format files
+* [VOX File Import](user-guide/importing-images-videos-3d-models.md#vox-models) - Import MagicaVoxel `.vox` models
 * [Open Blocks Model Import](release-history/v2.13.md#import-open-blocks-models) - Import models from the sibling app Open Blocks
 * [GLTF and GLB Model Import](user-guide/importing-images-videos-3d-models.md#gltf-and-glb-models) - Import scene hierarchies, materials, lights and animations using UnityGLTF, with a legacy importer as a fallback
+* [OBJ Model Import](user-guide/importing-images-videos-3d-models.md#obj-models) - Import models with polygon faces, including faces with more than four vertices
+* [Configurable Export Formats](user-guide/exporting-open-brush-sketches-to-other-apps/configuring-export.md) - Choose which files Open Brush writes when you export a sketch. The UnityGLTF exporter (`newglb`) preserves the scene hierarchy in a GLB file
+* [Large Mesh Support](user-guide/the-open-brush-config-file.md#flags-section) - Enable `LargeMeshSupport` to use 32-bit indices in exported meshes. This can keep large meshes in one piece at the cost of higher memory use
 * [Icosa Gallery Model Import](user-guide/importing-images-videos-3d-models.md#add-a-model-from-icosa-gallery) - Browse and add community models from inside Open Brush
 * [SVG Import](user-guide/importing-images-videos-3d-models.md) - Import SVG files as images or 3D meshes
 * [Point Cloud Import](user-guide/importing-images-videos-3d-models.md#point-clouds)
 * [Gaussian Splat Import](release-history/v2.33.md#gaussian-splat-import) *(upcoming)* - Place trained `.spz`, `.sog` and Gaussian splat `.ply` models alongside your strokes
-* [360 Panorama Backgrounds](release-history/v2.4-prismatic.md#360-panorama-background-import) - Import jpeg, png, and HDR panoramas (including stereoscopic)
+* [360° Panorama Backgrounds](user-guide/importing-images-videos-3d-models.md#use-a-360-background-image) - Preview how a JPEG, PNG or HDR panorama wraps around the scene before setting it as your background. Stereo panoramas are supported
 * [EXR Images and Cardboard Camera Panoramas](release-history/v2.33.md#exr-images-and-stereo-panoramas) *(upcoming)* - Import EXR references and backgrounds, or load a stereo `.vr.jpg` panorama with its recorded audio
 * [WebM Video Import](user-guide/importing-images-videos-3d-models.md#webm-video)
 * [LATK export](https://lightningartist.org)
@@ -33,6 +37,8 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 ### Painting & Drawing Tools
 
 * [Lazy Input](user-guide/lazy-input.md)
+* [Pressure-sensitive Strokes](release-history/v2.0-xr-update.md#pressure-sensitive-strokes) - Squeeze the controller trigger harder for a wider stroke on brushes that support pressure
+* [Straightedge Spheres on Standalone Headsets](user-guide/painting-with-open-brush.md#straightedge-shape-gesture) - Use the Straightedge loop gesture to draw spheres on Quest, as Tilt Brush already allowed on desktop VR
 * [Jitter](user-guide/repaint-tool.md#jitter)
 * [Repaint Tool](user-guide/repaint-tool.md) - Change brush type, color, or size of existing strokes
 * [Repaint Selection](user-guide/repaint-tool.md#repaint-selection) - Apply repaint tools to all selected strokes
@@ -45,7 +51,7 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 * [Bimanual Input](user-guide/bimanual-input-and-revolver.md#bimanual-input)
 * [The Revolver](user-guide/bimanual-input-and-revolver.md#revolver)
 * [Passthrough Hull Brush](user-guide/platform-and-device-support.md#passthrough-hull-brush) - Paint with passthrough effects
-* [Experimental Brushes](user-guide/experimental-mode.md)
+* [Experimental Brushes](user-guide/experimental-mode.md#turning-on-experimental-brushes) - Show or hide experimental brushes in the Brushes panel without restarting Open Brush
 * [Membrane Brushes](release-history/v2.33.md#membrane-brush) *(upcoming)* - Stretch a filled surface across a stroke’s boundary with these experimental brushes
 * [Darken Brush](release-history/v2.33.md#darken-brush) *(upcoming)* - Paint shadows over existing strokes with this experimental brush
 * [Logitech MX Ink Integration](user-guide/logitech-mx-ink.md) - Support for Logitech MX Ink stylus
@@ -61,7 +67,7 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 
 ### Selection & Transformation
 
-* [Transform Panel](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/extras-panel/transform-panel.md) - Axis locks, alignment tools, and precise positioning
+* [Transform Panel](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/extras-panel/transform-panel.md) - Align objects and enter precise positions. Lock movement or rotation on individual axes for strokes, imported media and guides
 * [Selection/Erase Filter](user-guide/selection-erase-filter.md)
 * [Full Selection Tools on Quest/Standalone VR](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/tools-panel/selection-options.md#selection-tools-on-queststandalone-vr) - "Select All" and "Invert Selection" now available
 * [Erase Media Widgets](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/tools-panel/selection-options.md#erase-media-widgets) - Use the erase tool on images, videos, and 3D models
@@ -70,7 +76,7 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 
 ### Organization & File Management
 
-* [Layers](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/extras-panel/layers-panel.md)
+* [Layers](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/extras-panel/layers-panel.md) - Organize strokes on named layers and page through them when they no longer fit on the panel
 * [Saved Stroke Gallery](user-guide/importing-images-videos-3d-models.md) - Save and reuse selections of brush strokes
 * [Merging Sketches](user-guide/merging-sketches.md)
 * [Hiding Brushes with Brush Tags](user-guide/brushes/hiding-brushes-with-brush-tags.md)
@@ -82,7 +88,8 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 * [Advanced Camera Tool](user-guide/exporting-videos/camera-tool-gifs-snapshots-video.md)
 * [Camera Paths on All Headsets](user-guide/exporting-videos/camera-paths-tool.md) - Create and edit camera paths on standalone devices
 * [Camera Paths by Flying or Drawing](user-guide/exporting-videos/camera-paths-tool.md#create-a-path) - Perform or draw a route and convert it to an editable path
-* [360° and Depth Snapshots](user-guide/exporting-videos/camera-tool-gifs-snapshots-video.md#360-snapshot) - Capture ODS panoramas and technical depth files
+* [360° and Depth Snapshots](user-guide/exporting-videos/camera-tool-gifs-snapshots-video.md#360-snapshot) - Take a panoramic snapshot or save a depth map alongside a color image
+* [Scripted Snapshots](user-guide/exporting-videos/camera-tool-gifs-snapshots-video.md#automated-colour-depth-and-normal-capture) - Use `app.snapshot` to capture color, depth and surface normals from a camera position and rotation you specify
 * [8K ODS Panorama Rendering](user-guide/exporting-videos/360-ods-video-workflow.md#choose-the-output-resolution) - Render offline panoramas up to 8,000 pixels wide
 * [Stereo Video Rendering](release-history/v2.33.md#better-video-rendering) *(upcoming)* - Render 8K × 8K stereo panoramas offline, preserve effects such as bloom in recordings, and encode video in H.264 or H.265
 * [Camera Path Rendering on All Devices](release-history/v2.13.md#camera-path-rendering-on-all-devices) - Render video frames on standalone headsets
@@ -98,6 +105,7 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 ### User Interface
 
 * [XR Keyboard](user-guide/xr-keyboard.md) - Built-in virtual keyboard for naming sketches and layers
+* [What's New](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/the-admin-panel/#using-the-admin-panel) - Read feature announcements in the Admin panel. The button lights up when there’s an unread item
 * [Multiple Language Support](release-history/v2.4-prismatic.md#multiple-language-support) - French, Spanish, German, Chinese, Japanese, Korean
 * [Switching hands](user-guide/switching-hands.md)
 * [Reset to "First Time"](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/the-admin-panel/settings.md#reset-to-first-time)
@@ -117,7 +125,7 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 
 ### Multiplayer & Collaboration
 
-* [Multiplayer Support](user-guide/multiplayer.md) - Up to 12 people can paint together in the same room
+* [Multiplayer Support](user-guide/multiplayer.md) - Paint together in rooms of up to 12 people. Spatial voice chat lets you hear where each speaker is, and the room owner can give participants editing or view-only access
 * [Passthrough Multiplayer](user-guide/multiplayer.md#passthrough-rooms) - Paint together over each participant's real surroundings
 * [Manual Colocation](user-guide/manual-colocation.md) - Align several headsets sharing the same physical room
 
@@ -125,7 +133,7 @@ Features marked *upcoming* are listed in the [v2.33 release notes](release-histo
 
 * [LIV Support](https://www.liv.tv)
 * [Oculus MRC fixes](user-guide/platform-and-device-support.md#oculus-mrc-fixes)
-* [Fly Tool](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/tools-panel/#fly-tool)
+* [Fly Tool](user-guide/using-the-open-brush-tools-quick-tools-and-menu-panels/tools-panel/) - Fly smoothly through your sketch in Advanced Mode
 * [JSON exports include sketch metadata](user-guide/exporting-open-brush-sketches-to-other-apps/configuring-export.md#json-exports-include-sketch-metadata)
 * [Precise slider control using thumb stick](user-guide/platform-and-device-support.md#precise-slider-control)
 
