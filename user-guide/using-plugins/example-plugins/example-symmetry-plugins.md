@@ -2,7 +2,7 @@
 
 ## Candy Cane, Holiday Tree, Plait and Snowflake
 
-Choose the **Symmetry** category in the Scripts panel, pick an example and activate it. Open the cog to adjust its parameters. These patterns use the brush and colour you paint with. See [Selecting and activating a plugin](../../using-plugins.md#selecting-and-activating-a-plugin) for the panel controls.
+Choose the **Symmetry** category in the Scripts panel, pick an example and activate it. Open the cog to adjust its parameters. These patterns use the brush and colour you paint with. See [Selecting and activating a plugin](../README.md#selecting-and-activating-a-plugin) for the panel controls.
 
 | Plugin | Try this |
 | --- | --- |
