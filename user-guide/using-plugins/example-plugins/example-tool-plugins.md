@@ -1,5 +1,13 @@
 # Example Tool Plugins
 
+### Crop existing strokes
+
+Open the Scripts panel, choose **Tool Plugins**, activate **Crop**, then open its settings cog. Clear any active stroke or widget selection before cropping.
+
+1. Choose **Sphere**, **Box**, **Capsule** or **Plane**. For a sphere, press the trigger at its centre and drag to its edge. The drag distance sets the radius. Box and Capsule use the same centre-out gesture and take their orientation from your controller at release.
+2. Release the trigger to apply the crop. By default, strokes inside the shape are kept and portions crossing the boundary are trimmed. Use **Reverse Outside/Inside** to cut a hole instead.
+3. For a plane, start on the cutting plane, drag and orient the controller to choose the cutting direction. Releasing keeps one side. Undo and reverse the setting if you wanted the other side.
+
 ### Circle
 
 <div align="left"><figure><img src="../../../.gitbook/assets/tool-circle_compressed.gif" alt="" width="375"><figcaption></figcaption></figure></div>
