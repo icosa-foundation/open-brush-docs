@@ -35,6 +35,14 @@ This is an example snippet showing the fields that affect capture and rendering:
 }
 ```
 
+### Choose a codec and encoding quality
+
+In the `Video` section, set `Encoder` to `"h.264"` or `"h.265"`. Use H.264 if the software receiving your video requires it. `Quality` is a constant rate factor (CRF). A lower number retains more detail and generally produces a larger file. The default is `18`.
+
+Leave `Preset` unset to use `faster` for live recording and `slow` for offline rendering, or specify a preset yourself. Compare a short render of the same camera move before encoding a long sketch. For an image sequence, use `OfflineFPS` and `OfflineResolution` to set the sampling rate and dimensions. Each offline render step produces one image.
+
+Set `PostEffectsOnCapture` in the `Flags` section to `true` to include effects such as bloom in the recording. See the [stereo panorama workflow](360-ods-video-workflow.md#render-an-8k-stereo-panorama) for 360° output.
+
 ### FPS and performance
 
 FPS affects memory use. Each frame must be rendered and encoded.

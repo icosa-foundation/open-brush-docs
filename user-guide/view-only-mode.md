@@ -34,7 +34,7 @@ This starts the regular Steam installation with painting and editing tools hidde
 
 ### Use a dedicated viewer build
 
-Dedicated viewer builds start in View-only mode automatically.
+Dedicated viewer builds for Android, iOS, macOS and Windows start in View-only mode automatically.
 
 ### Use the command line
 
@@ -94,6 +94,14 @@ Standard gamepads can also be used to navigate.
 2. Use the on-screen joystick to move horizontally.
 3. Use the up and down buttons to move vertically.
 4. Use the Sketchbook button to choose another sketch.
+
+Pinch with two fingers to move closer to or farther from the artwork. Use this to inspect a detail without changing the size of the artist’s sketch.
+
+### Explore a sketch in handheld AR
+
+On a supported phone or tablet, open a sketch and tap **AR**. Allow camera access if prompted. Once tracking starts, move or turn the device to change your viewpoint. The touch controls still let you reposition the artwork.
+
+Tap **Show room** to see the camera feed behind the sketch, or **Hide room** to see the sketch environment while keeping tracked navigation. Tap **Exit AR** to return to touchscreen navigation.
 
 ## Control View-only mode from a script
 

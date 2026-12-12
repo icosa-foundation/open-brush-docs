@@ -23,13 +23,19 @@ You can organize imported media into subfolders. See [Folder Navigation](folder-
 
 Panoramic background images replace the environment sky rather than appearing as movable image widgets.
 
-1. Copy a JPEG, PNG or HDR panorama to `Documents/Open Brush/Media Library/BackgroundImages`.
+1. Copy a JPEG, PNG, HDR or EXR panorama to `Documents/Open Brush/Media Library/BackgroundImages`.
 2. Open **Extras > Local Media Library** and select **Background Images**.
 3. Select a thumbnail to apply the panorama to the scene.
 
 The thumbnail is rendered on a preview sphere so you can see how the panorama wraps before selecting it. A 2:1 equirectangular image is treated as monoscopic. A 1:1 image is treated as an over-under stereoscopic panorama, with one eye's view above the other.
 
 Background-image folders and subfolders can be browsed with the same [Folder Navigation](folder-navigation.md) controls as other local media.
+
+### EXR images and Cardboard Camera panoramas
+
+For a flat EXR reference, put the file in `Media Library/Images` and use **Local Images**. For an equirectangular EXR that should surround the sketch, put it in `Media Library/BackgroundImages` and choose **Background Images**.
+
+For a stereo photo taken with Google Cardboard Camera, copy the original `.vr.jpg` file to **BackgroundImages**. Keep the full filename and the original file data. The second eye and any recorded audio are embedded in the JPEG. Select the panorama and view it in a headset to see the depth. If the photo contains audio, it plays with the background.
 
 ## Add a 3D model
 
@@ -43,14 +49,15 @@ On standalone headsets, model importing may need to be enabled in **Settings > E
 
 | Type | Format | Notes |
 | --- | --- | --- |
-| Images | PNG, JPEG, HDR |  |
+| Images | PNG, JPEG, HDR, EXR | Flat references or panoramic backgrounds. |
 | Images or 3D models | SVG | SVG files can be imported as either images or meshes. |
 | Video | MP4, MKV, MOV | Support depends on the operating system and installed codecs. |
 | Video | WEBM | Must use the VP8 codec. Transparency is supported on Windows only. |
 | 3D models | GLTF, GLB, OBJ | Supported on desktop and standalone devices. |
 | 3D models | FBX | PC and Mac only. |
 | 3D models | USD | PC and Mac only; support is experimental and uses an older importer. |
-| 3D models | PLY | Binary little-endian point clouds only. |
+| 3D models | PLY | Binary little-endian point clouds or trained Gaussian splats. |
+| 3D models | SPZ, SOG | Trained Gaussian splats. |
 | 3D models | VOX | MagicaVoxel voxel models. |
 
 ### GLTF and GLB models
@@ -64,6 +71,8 @@ When an imported file contains animation clips, Open Brush starts one clip autom
 Copy an `.svg` file to `Documents/Open Brush/Media Library/Images` to use it as a flat reference image, or to `Documents/Open Brush/Media Library/Models` to import its shapes as a 3D mesh. SVG reference images are rasterized when a sketch is exported to a format that cannot retain the SVG texture directly.
 
 ### VOX models
+
+To add, erase or recolour individual voxels after import, see [Edit a voxel model](using-the-open-brush-tools-quick-tools-and-menu-panels/the-admin-panel/labs-panel.md#edit-a-voxel-model).
 
 Open Brush imports MagicaVoxel `.vox` files through the Local Models tab. To keep a voxel model aligned to its original grid, set position snapping to `0.1` and rotation snapping to `90` before placing it. See [Grid and Angle Snapping](grid-and-angle-snapping.md).
 
@@ -86,6 +95,17 @@ The Icosa Gallery model browser lets you add community models without downloadin
 3. Browse the available models and select a thumbnail to add it to the active layer.
 
 Signed-in users can also browse models they have liked. An imported Icosa model behaves like other model widgets, so it can be moved, resized, pinned, selected or removed.
+
+### Gaussian splat models
+
+Copy a trained `.spz`, `.sog` or Gaussian splat `.ply` file to `Documents/Open Brush/Media Library/Models`. Open **Local Models** and select it. Grab the model to place it alongside your strokes. For PLY files, Open Brush reads the properties in the header to distinguish a trained splat from a conventional point cloud. Renaming a point cloud does not turn it into a splat.
+
+For a large model, the `Splats` section of [Open Brush.cfg](the-open-brush-config-file.md) offers two kinds of adjustment:
+
+1. **When importing**, set both `PruneOpacityBelow` and `PruneScaleFractionAbove` to enable filtering by opacity and relative size. Try changes on a fresh import so you can compare the result against the original.
+2. **When viewing**, `SortEveryNFrames` controls how often the splats are sorted as your viewpoint changes. A value of `1` sorts every frame. `2` sorts every other frame. If overlapping details appear in the wrong order as you move, try a shorter interval.
+
+To make a dataset for training your own model, see [Gaussian Capture](exporting-videos/gaussian-capture.md).
 
 ### Point clouds
 

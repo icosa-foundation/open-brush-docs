@@ -12,6 +12,12 @@ You’ll typically:
 2. Re-render offline at high quality.
 3. Inject 360 metadata for YouTube.
 
+### Render an 8K stereo panorama
+
+Record a camera path, open the render script created for the recording and choose **Omnidirectional Stereo 360, 8k x 8k 30 FPS**. This preset renders a square stereo panorama at 8000 × 8000. Use the preview option first to check the path and stereo framing before committing to the full render.
+
+For a single stereo image, the [HTTP API](../open-brush-api/) command `capture.360=snapshot360.png,4096,true` saves a snapshot 4096 pixels wide in **Snapshots**. The last argument includes post-processing, such as bloom.
+
 ### Choose the output resolution
 
 ODS renders default to `4096` pixels wide. To request a different width, add `OfflineResolution` to the `Video` section of your [Open Brush config file](../the-open-brush-config-file.md). Supported values range from `640` to `8000` pixels.

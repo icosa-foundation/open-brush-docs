@@ -137,6 +137,23 @@ See [Configuring Export](exporting-open-brush-sketches-to-other-apps/configuring
 2. **ExportFbxVersion**: (FBX201600 | FBX201400 | FBX201300 | FBX2012 | FBX201100) This setting specifies the version of the FBX file format to be used when exporting 3D models. Users can choose from FBX201600, FBX201400, FBX201300, FBX2012, or FBX201100. If not specified in the config file, the default version is FBX201400. If users experience issues importing the FBX file into older software, they may need to select an older version.
 3. **ExportStrokeTimestamp:** (true | false) This will put timing information into texcoord2 for all GLB exports. Timestamps are a vec3: x,y = the earliest/latest timestamp in the stroke which contains that vertex. z = the timestamp for that vertex. This setting defaults to true but can be disabled to reduce file size.
 
+### Adjust bloom
+
+In v2.33 Open Brush uses Unity 6 and the Universal Render Pipeline. Bloom also works on standalone headsets. To adjust the glow around bright strokes, add a `PostProcessingFx` section to your config and restart Open Brush. If the file already has this section, edit its values in place.
+
+```json
+{
+  "PostProcessingFx": {
+    "BloomAmount": 0.5,
+    "BloomThreshold": 1.05
+  }
+}
+```
+
+`BloomAmount` scales the effect from `0` (off) to `1` (full strength for the current quality level). `BloomThreshold` controls which pixels contribute. Raise it to restrict the glow to brighter highlights. Try changing one value at a time while comparing the same bright stroke against a dark backdrop.
+
+On Quest 3 and 3S the sketch complexity warning appears at three million vertices in v2.33. For ways to reduce the cost of a sketch, see [Memory limits and brush costs](brushes/memory-limits-and-brush-costs.md).
+
 ### Setting config values from the command line
 
 Any of the above settings in the Open Brush.cfg file can also be specified on the command line (not applicable to Quest users). The format is --Section.Setting \<value>. For example:
