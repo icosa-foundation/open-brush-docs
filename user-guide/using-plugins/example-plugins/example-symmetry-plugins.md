@@ -1,5 +1,16 @@
 # Example Symmetry Plugins
 
+## Candy Cane, Holiday Tree, Plait and Snowflake
+
+Choose the **Symmetry** category in the Scripts panel, pick an example and activate it. Open the cog to adjust its parameters. These patterns use the brush and colour you paint with. See [Selecting and activating a plugin](../../using-plugins.md#selecting-and-activating-a-plugin) for the panel controls.
+
+| Plugin | Try this |
+| --- | --- |
+| Candy Cane | Draw a long stroke to see the twisting strands. Change **Large twist** for the overall turn and **Small twist** for the turns within each bundle. |
+| Holiday Tree | Draw the trunk from its base towards its tip. Reduce **Branch spacing** for closer branches, or change **Maximum branches** to limit their number. |
+| Plait | Draw a curved line to guide the braid. Change **Strands** to alter its thickness and **Cycles per unit size** to tighten or loosen the weave. |
+| Snowflake | Draw one arm away from the centre. **Rotations** sets the radial repetition. Try **Rotation hue shift** to vary colour around the snowflake. |
+
 ### AutoLathe
 
 <div align="left"><figure><img src="../../../.gitbook/assets/symmetry-autolathe_compressed.gif" alt="" width="375"><figcaption></figcaption></figure></div>

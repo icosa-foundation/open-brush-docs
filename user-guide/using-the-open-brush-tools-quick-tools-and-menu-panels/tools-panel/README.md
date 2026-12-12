@@ -60,13 +60,8 @@
     3. To adjust the mirror back to default, grab and move the mirror onto the snapback widget.
     4. To spin the mirror, grab the mirror using the Grip button on the right side of your painting controller. Throw the mirror to spin it in an infinite loop. You can then paint within this loop.
 
-    If you long-press the mirror tool you get the following options:
+    Press and hold **Mirror** to choose a symmetry pattern, recall the widget, or create and revisit linked mirrors. See the [Multi Mirror guide](../../multimirror.md).
 
-    \
-    ![](../../../.gitbook/assets/image-065.png)\
-    \
-    The second button is the Mirror Recall button. This will recall a Mirror that is out of reach.\
-    <mark style="color:blue;">(If you like the mirror - you might want to check out the multi-mirror )</mark>
 8. **Straight Edge Tool**. Use the straight edge tool to paint in straight lines between two points.
 9.  **Fly Tool**. The Fly tool allows you to navigate through your sketch smoothly, similar to flying in a video game. This is particularly useful for:
 
