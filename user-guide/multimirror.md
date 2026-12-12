@@ -1,6 +1,6 @@
 # Multi Mirror
 
-{% embed url="https://www.youtube.com/watch?v=WIAsbqW_j8U" %}
+{% embed url="https://youtu.be/5GP54p6xlyk" %}
 
 ### What does it do?
 
@@ -53,6 +53,8 @@ This screen allows you to vary the colour of each stroke based on waveforms of y
 1. Open the mirror settings and enable **Linked mirror** before drawing. Draw a test stroke, then edit one member of the group. Supported edits propagate to its symmetry partners. Duplicated images, videos and models can also belong to linked groups.
 2. Use **New Mirror** to start another arrangement. It starts offset from the current mirror with its settings. Move it into place, choose a pattern and draw. Use **Previous mirror** and **Next Mirror** to return to an earlier linked mirror and adjust its pattern.
 3. To edit existing copies independently, recall their mirror and choose **Unlink All**. This detaches the current content of that mirror in one undoable step. The mirror can still link new strokes. Turn off linked mode if you want subsequent copies to be independent too.
+
+{% embed url="https://youtu.be/SpQb5F82QFI" %}
 
 ### Creating Patterns From Existing Brush Strokes
 

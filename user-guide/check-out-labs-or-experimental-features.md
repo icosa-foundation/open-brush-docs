@@ -19,9 +19,11 @@ To try out newer features, you can open up the Labs panel. Here you will find so
 
 Add capture-volume widgets and export images, camera poses and sparse point data for Gaussian splat training.
 
-### [**Multi Mirror**](multimirror.md)
+### Edit strokes and voxels
 
-<div align="left"><figure><img src="../.gitbook/assets/image-030.png" alt=""><figcaption></figcaption></figure></div>
+Use [Reshape](using-the-open-brush-tools-quick-tools-and-menu-panels/the-admin-panel/labs-panel.md#reshape-existing-strokes) to move or smooth part of a stroke and [Tint](using-the-open-brush-tools-quick-tools-and-menu-panels/the-admin-panel/labs-panel.md#tint-part-of-a-stroke) to recolour part of one. With the [voxel tools](using-the-open-brush-tools-quick-tools-and-menu-panels/the-admin-panel/labs-panel.md#edit-a-voxel-model) you can build a new model or edit one you imported.
+
+Looking for [Multi Mirror](multimirror.md)? Open **Mirror** on the Tools panel and long-press it to choose a symmetry mode.
 
 ### [Export your sketch as a 3d file](exporting-open-brush-sketches-to-other-apps/)
 
