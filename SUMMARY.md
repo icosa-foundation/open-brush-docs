@@ -131,7 +131,7 @@
   * [Open Brush AsCanvas Notes](developer-notes/open-brush-ascanvas-notes.md)
   * [Unity Versions](developer-notes/unity-versions.md)
 * [Release History](release-history.md)
-  * [v2.33 (Upcoming)](release-history/v2.33.md)
+  * [v2.33 "Has Xmas Come Early?"](release-history/v2.33.md)
   * [v2.32 (Skipped)](release-history/v2.32.md)
   * [v2.31](release-history/v2.31.md)
   * [v2.30](release-history/v2.30.md)
