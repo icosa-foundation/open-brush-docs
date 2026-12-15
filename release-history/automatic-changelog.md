@@ -1,6 +1,6 @@
 # Changelog since v2.32
 
-[Full release details](https://github.com/icosa-foundation/open-brush/compare/v2.32...6402d6e21ec313bb740a0f2d4c52a99e6de599b2)
+[Full release details](https://github.com/icosa-foundation/open-brush/compare/v2.32...c1b04d4914ca4d7e9ec33ead073472ed020c2a40)
 
 ## 🚀 Features
 
