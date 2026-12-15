@@ -1,24 +1,14 @@
 # Changelog since v2.32
 
-[Full release details](https://github.com/icosa-foundation/open-brush/compare/v2.32...5f91eda037266301ab6211b5e9f5fecaf8c93f01)
+[Full release details](https://github.com/icosa-foundation/open-brush/compare/v2.32...6402d6e21ec313bb740a0f2d4c52a99e6de599b2)
 
 ## 🚀 Features
 
-- Upgrade to Unity 6, URP and OpenXR ([PR #1046](https://github.com/icosa-foundation/open-brush/pull/1046) by @andybak)
-
-- Hand tracking and hand-based interface interaction ([PR #1136](https://github.com/icosa-foundation/open-brush/pull/1136) by @andybak)
-
-- Reworked Push Pull sculpting with Attract/Repel behavior ([PR #1140](https://github.com/icosa-foundation/open-brush/pull/1140) by @andybak)
-
-- Increase Quest sketch complexity limits ([PR #1108](https://github.com/icosa-foundation/open-brush/pull/1108) by @andybak)
-
-- Configurable Gaussian splat rendering and import settings ([PR #1158](https://github.com/icosa-foundation/open-brush/pull/1158) by @andybak)
+- Unity 6 Kitchen Sink ([PR #1069](https://github.com/icosa-foundation/open-brush/pull/1069) by @andybak)
 
 - Default media files improvements ([PR #1155](https://github.com/icosa-foundation/open-brush/pull/1155) by @andybak)
 
 - Crop strokes ([PR #984](https://github.com/icosa-foundation/open-brush/pull/984) by @andybak)
-
-- VR JPEG 360 image import, including spatial audio ([PR #1112](https://github.com/icosa-foundation/open-brush/pull/1112) by @andybak)
 
 - Tool plugin stroke preview ([PR #1022](https://github.com/icosa-foundation/open-brush/pull/1022) by @andybak)
 
@@ -53,6 +43,8 @@
 - Voxel editing ([PR #1024](https://github.com/icosa-foundation/open-brush/pull/1024) by @andybak)
 
 - Symmetry stroke linking ([PR #1175](https://github.com/icosa-foundation/open-brush/pull/1175) by @andybak)
+
+- v2.33 release tasks ([PR #1251](https://github.com/icosa-foundation/open-brush/pull/1251) by @andybak)
 
 
 ## 🐛 Fixes
@@ -146,6 +138,8 @@
 - Update imm plugin ([PR #1167](https://github.com/icosa-foundation/open-brush/pull/1167) by @andybak)
 
 - Bump the all-actions-updates group across 1 directory with 2 updates ([PR #1230](https://github.com/icosa-foundation/open-brush/pull/1230) by @dependabot[bot])
+
+- v2.33 release tasks ([PR #1251](https://github.com/icosa-foundation/open-brush/pull/1251) by @andybak)
 
 
 ## 💬 Uncategorized
