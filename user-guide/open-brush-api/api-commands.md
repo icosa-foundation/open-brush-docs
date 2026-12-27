@@ -45,10 +45,17 @@ http://localhost:40074/api/v1?app.snapshot=0,10,0,0,45,45,capture.png,1024,768
 This creates `capture.png`, `capture_depth.png`, `capture_depth16.png`, `capture_depth.exr`, `capture_depth.json` and `capture_normals.png`.
 
 
-**listenfor.strokes** (string url) [Try it](http://localhost:40074/api/v1?/api/v1?listenfor.strokes=http://localhost:8000/)
+**listenfor.strokes** (string url) [Try it](http://localhost:40074/api/v1?listenfor.strokes=http://localhost:8000/)
 
-Adds the url of an app that wants to receive the data for a stroke as each one is finished  
-  
+Registers a URL for legacy text commands per completed stroke. The brush.size.absolute command gives the width in canvas units.
+
+**listenfor.strokes.binary** (string url, Boolean gzip) [Try it](http://localhost:40074/api/v1?listenfor.strokes.binary=http://localhost:8000/)
+
+Registers a URL for binary POSTs containing one or more completed strokes. Append ,true to enable gzip for bodies of at least 4096 bytes. Check for OBS1 with query.strokes.format.
+
+**listenfor.strokes.json** (string url, Boolean gzip) [Try it](http://localhost:40074/api/v1?listenfor.strokes.json=http://localhost:8000/)
+
+Registers a URL for one JSON POST per completed stroke. Append ,true to enable gzip for bodies of at least 4096 bytes. To draw a stroke, POST the same JSON to /api/v1/strokes.
 
 **showfolder.scripts** [Try it](http://localhost:40074/api/v1?/api/v1?showfolder.scripts)
 
@@ -619,6 +626,10 @@ Sets the current color. colorString can either be a hex value or a css color nam
 
 Sets the current brush size  
   
+
+**brush.size.absolute** (float size) [Try it](http://localhost:40074/api/v1?brush.size.absolute=0.5)
+
+Sets the current brush size as a stroke width in Open Brush units, limited to the range allowed by the current brush
 
 **brush.size.add** (float amount) [Try it](http://localhost:40074/api/v1?/api/v1?brush.size.add=0.1)
 
