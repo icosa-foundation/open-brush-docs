@@ -45,25 +45,10 @@ http://localhost:40074/api/v1?app.snapshot=0,10,0,0,45,45,capture.png,1024,768
 This creates `capture.png`, `capture_depth.png`, `capture_depth16.png`, `capture_depth.exr`, `capture_depth.json` and `capture_normals.png`.
 
 
-**listenfor.strokes** (string url)
+**listenfor.strokes** (string url) [Try it](http://localhost:40074/api/v1?/api/v1?listenfor.strokes=http://localhost:8000/)
 
-Registers a callback for separate legacy text commands as each stroke finishes. See [Sending and receiving strokes](streaming-strokes.md) for the command order and a comparison with JSON and binary.
-
-**query.strokes.format**
-
-Returns `OBS1` on builds that support JSON and binary stroke POSTs.
-
-**listenfor.strokes.json** (string url, bool gzip = false)
-
-Registers a callback for one self-contained JSON POST per stroke. See the [standalone receiver example](streaming-strokes.md#receive-strokes-from-open-brush).
-
-**listenfor.strokes.binary** (string url, bool gzip = false)
-
-Registers a callback for [OBS1 binary records](streaming-strokes.md#obs1-binary-layout). A single POST can contain multiple strokes.
-
-**POST /api/v1/strokes**
-
-[Draw a stroke](streaming-strokes.md#draw-a-stroke-in-open-brush) from JSON or binary without registering a callback.
+Adds the url of an app that wants to receive the data for a stroke as each one is finished  
+  
 
 **showfolder.scripts** [Try it](http://localhost:40074/api/v1?/api/v1?showfolder.scripts)
 
@@ -634,10 +619,6 @@ Sets the current color. colorString can either be a hex value or a css color nam
 
 Sets the current brush size  
   
-
-**brush.size.absolute** (float size)
-
-Sets the current pointer width in Open Brush units, clamped to the brush's allowed range. The [legacy stroke listener](streaming-strokes.md#legacy-commands) sends this value in canvas space so receivers can reproduce scaled widths.
 
 **brush.size.add** (float amount) [Try it](http://localhost:40074/api/v1?/api/v1?brush.size.add=0.1)
 
