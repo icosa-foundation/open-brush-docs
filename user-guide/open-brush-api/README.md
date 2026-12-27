@@ -28,6 +28,10 @@ You can write scripts to modify existing sketches ("change the color of all stro
 
 There are commands for features that are currently not exposed in the Open Brush UI such as resizing strokes and adding points to existing strokes. The example scripts should give you plenty of ideas.
 
+### Can I send and receive brush strokes?
+
+See [Sending and receiving strokes](streaming-strokes.md) to draw a stroke with a single POST, receive strokes in a standalone Python script, or stream a sketch to Blender.
+
 ### Can I run scripts automatically at startup?
 
 Yep. All you need to do is to create a text file called "startup.sketchscript"
