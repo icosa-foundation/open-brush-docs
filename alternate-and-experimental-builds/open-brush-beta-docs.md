@@ -12,7 +12,7 @@ Choose your platform below to get started.
 
 | Platform | Recommended method |
 | --- | --- |
-| Steam on PC or Steam Frame | Opt in through Steam **Properties → Betas** |
+| Steam on PC or Steam Frame | Opt in through Steam **Properties → Game Versions & Betas** |
 | Quest or Meta PC app | Select the **Beta** release channel |
 | Windows or Quest sideload | Download a build from [Itch.io](https://openbrush.itch.io/openbrush) or [GitHub Releases](https://github.com/icosa-foundation/open-brush/releases/) |
 
@@ -23,8 +23,8 @@ Choose your platform below to get started.
 
    ![](../.gitbook/assets/image-022.png)
 
-3. Select **Betas** in the left sidebar.
-4. In the dropdown, choose **beta**. You can also choose [experimental mode](main-experimental-build.md), or choose **None** to return to the normal release.
+3. Select **Game Versions & Betas** in the left sidebar (older Steam versions call it **Betas**).
+4. In the list, choose **beta**. You can also choose [experimental mode](main-experimental-build.md), or choose **Default Public Version** to return to the normal release.
 5. Close the Properties window and wait for Steam to finish updating Open Brush.
 
 ## Meta: opt in to the beta
@@ -86,6 +86,6 @@ Suggestions, and reports of things that work well, are useful too. They help us 
 
 ## Returning to the normal release
 
-1. Steam: return to **Properties → Betas** and choose **None**.
+1. Steam: return to **Properties → Game Versions & Betas** and choose **Default Public Version**. For what a switch does to files and saves in general, see [switching a Steam game between versions](https://steamvaults.org/blog/steam-client-beta-vs-game-beta-branches).
 2. Meta: return to the release-channel selector and choose **LIVE**.
 3. Standalone builds: uninstall the beta package, then install the normal release from your usual store or download page.
